@@ -97,6 +97,11 @@ is tiny and all three heads overfit it, so this is a screening signal, not a fin
 Inkling 2 Mini needs a Blackwell GPU in vLLM's nightly image and a loader patch: see `inkling_attempts.md`.
 After the same post-training, Muse is best on ARC, CSQA and Q&A and Qwen on intent routing.
 
+A full run on Muse Glimmer was costed on 24 November but not run. CLM's training vectors are published only for
+Qwen3-8B, so a new backbone has to re-embed all 62.45M pairs. On one H100 Muse embedded 78 pairs a second at full
+document length, which is $21 per million pairs and about $1,360 for the whole set plus its hard negatives
+([`muse_calibration_2026-11-24.md`](../results/innovations/muse_calibration_2026-11-24.md)).
+
 ## 5. Post-training (idea 5)
 
 Full table, T-Rex runs and costs: `results/innovations/slice_run_2026-11-22.md`.

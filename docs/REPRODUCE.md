@@ -60,6 +60,7 @@ Only day totals were recorded, from Modal's billing page.
 | Day 2, 22 Nov (`day2_2026-11-22.md`) | blends, distillation, anchor, agent data, T-Rex with the shield on and off, first DeepSWE seed | about $21 (the meter went from $42.33 to $63.15) |
 | Day 3, 23 Nov (`day3_2026-11-23.md`) | held-out test, two more blends, T-Rex over 15 seeds, four more DeepSWE seeds, AWQ accuracy, demo sample | about $5 (the meter read $68.09 after the last job) |
 | All three | | about $68 |
+| Muse calibration, 24 Nov (`muse_calibration_2026-11-24.md`) | cost check for a full Muse Glimmer run, not part of v0.1 | $2.88 (the meter read $70.97 after it) |
 
 Cost and wall-clock per Modal job were not recorded. Only the totals per round above were.
 
