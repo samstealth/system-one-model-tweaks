@@ -1,0 +1,33 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "adapter": "runs/op06_cpu150",
+ "data": "heldout/choice_test.jsonl",
+ "per_source": 200,
+ "seed": 0,
+ "shuffle": false,
+ "device": "cpu",
+ "rows": 1600,
+ "acc": {
+  "heldout_bfcl": 0.89,
+  "heldout_bitext": 0.79,
+  "heldout_hwu64": 0.78,
+  "heldout_massive": 0.74,
+  "heldout_medmcqa": 0.355,
+  "heldout_mmlu": 0.445,
+  "heldout_qasc": 0.565,
+  "heldout_sciq": 0.785
+ },
+ "n": {
+  "heldout_bfcl": 200,
+  "heldout_massive": 200,
+  "heldout_hwu64": 200,
+  "heldout_bitext": 200,
+  "heldout_sciq": 200,
+  "heldout_qasc": 200,
+  "heldout_mmlu": 200,
+  "heldout_medmcqa": 200
+ },
+ "acc_all": 0.66875,
+ "seconds": 700.8,
+ "ms_per_row_batched": 438.0
+}
