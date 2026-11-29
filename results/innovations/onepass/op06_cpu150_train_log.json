@@ -1,0 +1,111 @@
+{
+ "args": {
+  "cmd": "train",
+  "model": "Qwen/Qwen3-0.6B",
+  "adapter": "",
+  "data": "choice/choice_train.jsonl",
+  "per_source": 0,
+  "seed": 0,
+  "shuffle": false,
+  "device": "cpu",
+  "dtype": "auto",
+  "batch": 4,
+  "max_len": 768,
+  "out": "runs/op06_cpu150",
+  "n": 100,
+  "steps": 150,
+  "epochs": 1.0,
+  "accum": 1,
+  "lr": 0.0002,
+  "warmup": 10,
+  "rank": 16,
+  "full": false,
+  "grad_ckpt": true,
+  "log_every": 10
+ },
+ "steps": 150,
+ "rows": 232541,
+ "log": [
+  {
+   "step": 1,
+   "loss": 0.1956,
+   "seconds": 17.8
+  },
+  {
+   "step": 11,
+   "loss": 0.6478,
+   "seconds": 195.2
+  },
+  {
+   "step": 21,
+   "loss": 1.2549,
+   "seconds": 377.7
+  },
+  {
+   "step": 31,
+   "loss": 2.2289,
+   "seconds": 553.6
+  },
+  {
+   "step": 41,
+   "loss": 0.3836,
+   "seconds": 726.2
+  },
+  {
+   "step": 51,
+   "loss": 0.0788,
+   "seconds": 908.7
+  },
+  {
+   "step": 61,
+   "loss": 1.569,
+   "seconds": 1054.6
+  },
+  {
+   "step": 71,
+   "loss": 0.6264,
+   "seconds": 1240.0
+  },
+  {
+   "step": 81,
+   "loss": 0.0074,
+   "seconds": 1438.7
+  },
+  {
+   "step": 91,
+   "loss": 0.9846,
+   "seconds": 1573.0
+  },
+  {
+   "step": 101,
+   "loss": 1.0112,
+   "seconds": 1734.1
+  },
+  {
+   "step": 111,
+   "loss": 0.3593,
+   "seconds": 1905.1
+  },
+  {
+   "step": 121,
+   "loss": 0.4887,
+   "seconds": 2071.7
+  },
+  {
+   "step": 131,
+   "loss": 0.5656,
+   "seconds": 2225.0
+  },
+  {
+   "step": 141,
+   "loss": 1.0022,
+   "seconds": 2384.2
+  },
+  {
+   "step": 150,
+   "loss": 0.3379,
+   "seconds": 2530.4
+  }
+ ],
+ "seconds": 2531.0
+}

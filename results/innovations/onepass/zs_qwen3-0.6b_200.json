@@ -1,0 +1,33 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "adapter": "",
+ "data": "heldout/choice_test.jsonl",
+ "per_source": 200,
+ "seed": 0,
+ "shuffle": false,
+ "device": "cpu",
+ "rows": 1600,
+ "acc": {
+  "heldout_bfcl": 0.44,
+  "heldout_bitext": 0.755,
+  "heldout_hwu64": 0.765,
+  "heldout_massive": 0.725,
+  "heldout_medmcqa": 0.335,
+  "heldout_mmlu": 0.385,
+  "heldout_qasc": 0.51,
+  "heldout_sciq": 0.705
+ },
+ "n": {
+  "heldout_bfcl": 200,
+  "heldout_massive": 200,
+  "heldout_hwu64": 200,
+  "heldout_bitext": 200,
+  "heldout_sciq": 200,
+  "heldout_qasc": 200,
+  "heldout_mmlu": 200,
+  "heldout_medmcqa": 200
+ },
+ "acc_all": 0.5775,
+ "seconds": 988.2,
+ "ms_per_row_batched": 617.6
+}
